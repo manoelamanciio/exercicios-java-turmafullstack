@@ -8,9 +8,12 @@ public class Exercico02 {
         System.out.println("Informe o valor do m³ R$: ");
         double valorM3 = sc.nextDouble();
         System.out.println("Informe o valor da tarifa fixa R$: ");
-        double taxaFixa = sc.nextDouble();
+        double tarifaFixa = sc.nextDouble();
         System.out.println("Informe o valor percentual do esgoto: ");
         double percentualEsgoto = sc.nextDouble();
+
+        double custoAgua = volumeM3 * valorM3;
+        double subtotal = custoAgua + tarifaFixa;
 
         sc.close();
     }

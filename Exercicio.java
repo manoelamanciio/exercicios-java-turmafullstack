@@ -2,7 +2,8 @@
 
 import java.util.Scanner;
 
-public class Exercicio01 {
+public class Exercicio-estruturas-imperativas{
+
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         System.out.println("Digite a quantidade de horas que você trabalha no mês: ");
