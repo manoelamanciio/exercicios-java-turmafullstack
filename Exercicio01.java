@@ -12,7 +12,7 @@ public class Exercicio01 {
 
         double valorBruto = horaTrabalhadanoMes * valorHoraTrabalho;
 
-        System.out.printf("Salário bruto: %.2f", valorBruto);
+        System.out.printf("Salário bruto: %.2f\n", valorBruto);
 
         sc.close();
     }
