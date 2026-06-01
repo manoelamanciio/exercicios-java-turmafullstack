@@ -14,6 +14,11 @@ public class Exercico02 {
 
         double custoAgua = volumeM3 * valorM3;
         double subtotal = custoAgua + tarifaFixa;
+        double valorEsgoto = subtotal * (percentualEsgoto / 100.0);
+        double valorTotal = subtotal + valorEsgoto;
+
+        System.out.printf("Subtotal: R$ %.2f\n", subtotal);
+        System.out.printf("Total a pagar: R$ %.2f", valorTotal);
 
         sc.close();
     }
